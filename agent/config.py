@@ -1,0 +1,17 @@
+import os
+
+SERVER_URL = os.getenv('VIBEMAN_SERVER_URL', 'http://localhost:3001')
+
+SCREENSHOT_FPS = int(os.getenv('VIBEMAN_SCREENSHOT_FPS', '15'))
+SCREENSHOT_QUALITY = int(os.getenv('VIBEMAN_SCREENSHOT_QUALITY', '70'))
+SCREENSHOT_MAX_WIDTH = int(os.getenv('VIBEMAN_SCREENSHOT_WIDTH', '1280'))
+SCREENSHOT_MAX_HEIGHT = int(os.getenv('VIBEMAN_SCREENSHOT_HEIGHT', '720'))
+
+RECONNECT_DELAY = int(os.getenv('VIBEMAN_RECONNECT_DELAY', '5'))
+RECONNECT_ATTEMPTS = int(os.getenv('VIBEMAN_RECONNECT_ATTEMPTS', '0'))
+
+KEYBOARD_MONITORING = os.getenv('VIBEMAN_KEYBOARD_MONITORING', 'true').lower() == 'true'
+WATCHDOG_ENABLED = os.getenv('VIBEMAN_WATCHDOG_ENABLED', 'true').lower() == 'true'
+WATCHDOG_INTERVAL = int(os.getenv('VIBEMAN_WATCHDOG_INTERVAL', '5'))
+
+DEBUG = os.getenv('VIBEMAN_DEBUG', 'false').lower() == 'true'

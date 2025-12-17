@@ -1,0 +1,453 @@
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 01:02:13"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 01:02:13"}
+{"level":"info","message":"Client connected: rS8ZB5073vwC4tjyAAAB","timestamp":"2025-11-17 01:03:58"}
+{"level":"info","message":"Agent registered: Kxrty@DESKTOP-EEIBEII [DESKTOP-EEIBEII_Kxrty_1763330638]","timestamp":"2025-11-17 01:03:58"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 01:04:54"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 01:04:54"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 01:08:45"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 01:08:45"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 01:14:22"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 01:14:22"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 01:47:18"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 01:47:18"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 02:27:10"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 02:27:10"}
+{"level":"info","message":"Client connected: bvdJ7NmMqt2peRPCAAAB","timestamp":"2025-11-17 02:35:02"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763336102]","timestamp":"2025-11-17 02:35:02"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336102: reg query HKLM\\SAM","timestamp":"2025-11-17 02:35:09"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336102: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 02:35:12"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336102: net localgroup administrators hacker /add","timestamp":"2025-11-17 02:35:15"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336102: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 02:35:18"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336102: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 02:35:21"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763336102","timestamp":"2025-11-17 02:37:18"}
+{"level":"info","message":"Client disconnected: bvdJ7NmMqt2peRPCAAAB","timestamp":"2025-11-17 02:37:18"}
+{"level":"info","message":"Client connected: yct8gOPA-YVYAaAAAAAD","timestamp":"2025-11-17 02:37:40"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763336260]","timestamp":"2025-11-17 02:37:40"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336260: reg query HKLM\\SAM","timestamp":"2025-11-17 02:37:47"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336260: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 02:37:50"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336260: net localgroup administrators hacker /add","timestamp":"2025-11-17 02:37:53"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336260: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 02:37:56"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336260: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 02:37:59"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763336260","timestamp":"2025-11-17 02:38:36"}
+{"level":"info","message":"Client disconnected: yct8gOPA-YVYAaAAAAAD","timestamp":"2025-11-17 02:38:36"}
+{"level":"info","message":"Client connected: mRoT6xumY780fYWTAAAF","timestamp":"2025-11-17 02:41:47"}
+{"level":"info","message":"Dashboard connected: mRoT6xumY780fYWTAAAF","timestamp":"2025-11-17 02:41:47"}
+{"level":"info","message":"Dashboard connected: mRoT6xumY780fYWTAAAF","timestamp":"2025-11-17 02:41:47"}
+{"level":"info","message":"Client connected: Z9K8pKltdY-Yt7xwAAAH","timestamp":"2025-11-17 02:42:18"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763336538]","timestamp":"2025-11-17 02:42:18"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336538: reg query HKLM\\SAM","timestamp":"2025-11-17 02:42:25"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336538: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 02:42:28"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336538: net localgroup administrators hacker /add","timestamp":"2025-11-17 02:42:31"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763336538 by auditor_1763336507085","timestamp":"2025-11-17 02:42:32"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336538: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 02:42:34"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336538: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 02:42:37"}
+{"level":"info","message":"Auditor auditor_1763336507085 started viewing session demo_DESKTOP-EEIBEII_1763336538","timestamp":"2025-11-17 02:42:39"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763336538","timestamp":"2025-11-17 02:43:03"}
+{"level":"info","message":"Client disconnected: Z9K8pKltdY-Yt7xwAAAH","timestamp":"2025-11-17 02:43:03"}
+{"level":"info","message":"Client disconnected: mRoT6xumY780fYWTAAAF","timestamp":"2025-11-17 02:48:35"}
+{"level":"info","message":"Client connected: eCfPwUHYLgpjhVSyAAAJ","timestamp":"2025-11-17 02:48:35"}
+{"level":"info","message":"Dashboard connected: eCfPwUHYLgpjhVSyAAAJ","timestamp":"2025-11-17 02:48:35"}
+{"level":"info","message":"Dashboard connected: eCfPwUHYLgpjhVSyAAAJ","timestamp":"2025-11-17 02:48:35"}
+{"level":"info","message":"Client connected: -Y-ZG3pTbLEEvPN6AAAL","timestamp":"2025-11-17 02:49:54"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763336994]","timestamp":"2025-11-17 02:49:54"}
+{"level":"info","message":"Client disconnected: eCfPwUHYLgpjhVSyAAAJ","timestamp":"2025-11-17 02:49:58"}
+{"level":"info","message":"Client connected: W8QAk0gFo2c9djM0AAAN","timestamp":"2025-11-17 02:49:58"}
+{"level":"info","message":"Dashboard connected: W8QAk0gFo2c9djM0AAAN","timestamp":"2025-11-17 02:49:58"}
+{"level":"info","message":"Dashboard connected: W8QAk0gFo2c9djM0AAAN","timestamp":"2025-11-17 02:49:58"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336994: reg query HKLM\\SAM","timestamp":"2025-11-17 02:50:01"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336994: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 02:50:04"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336994: net localgroup administrators hacker /add","timestamp":"2025-11-17 02:50:07"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336994: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 02:50:10"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763336994: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 02:50:13"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763336994","timestamp":"2025-11-17 02:50:39"}
+{"level":"info","message":"Client disconnected: -Y-ZG3pTbLEEvPN6AAAL","timestamp":"2025-11-17 02:50:39"}
+{"level":"info","message":"Client disconnected: W8QAk0gFo2c9djM0AAAN","timestamp":"2025-11-17 02:51:41"}
+{"level":"info","message":"Client connected: lY7Ijz_cjH7Rvqy3AAAP","timestamp":"2025-11-17 02:51:41"}
+{"level":"info","message":"Dashboard connected: lY7Ijz_cjH7Rvqy3AAAP","timestamp":"2025-11-17 02:51:41"}
+{"level":"info","message":"Dashboard connected: lY7Ijz_cjH7Rvqy3AAAP","timestamp":"2025-11-17 02:51:41"}
+{"level":"info","message":"Client disconnected: lY7Ijz_cjH7Rvqy3AAAP","timestamp":"2025-11-17 02:52:11"}
+{"level":"info","message":"Client connected: IF3FLCEY-Vz07TiwAAAR","timestamp":"2025-11-17 02:52:11"}
+{"level":"info","message":"Dashboard connected: IF3FLCEY-Vz07TiwAAAR","timestamp":"2025-11-17 02:52:11"}
+{"level":"info","message":"Dashboard connected: IF3FLCEY-Vz07TiwAAAR","timestamp":"2025-11-17 02:52:11"}
+{"level":"info","message":"Client disconnected: IF3FLCEY-Vz07TiwAAAR","timestamp":"2025-11-17 03:02:11"}
+{"level":"info","message":"Client connected: d7H0vwCzCf0Ewj5gAAAT","timestamp":"2025-11-17 03:02:12"}
+{"level":"info","message":"Dashboard connected: d7H0vwCzCf0Ewj5gAAAT","timestamp":"2025-11-17 03:02:12"}
+{"level":"info","message":"Dashboard connected: d7H0vwCzCf0Ewj5gAAAT","timestamp":"2025-11-17 03:02:12"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:08:49"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:08:49"}
+{"level":"info","message":"Client connected: FpkUCMnHEPfH-1_MAAAB","timestamp":"2025-11-17 03:08:50"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:19:07"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:19:07"}
+{"level":"info","message":"Client connected: Bzye3Mymlbki1Zx0AAAB","timestamp":"2025-11-17 03:19:17"}
+{"level":"info","message":"Dashboard connected: Bzye3Mymlbki1Zx0AAAB","timestamp":"2025-11-17 03:19:17"}
+{"level":"info","message":"Dashboard connected: Bzye3Mymlbki1Zx0AAAB","timestamp":"2025-11-17 03:19:17"}
+{"level":"info","message":"Client connected: EIOnCWU3qJ6fjKXhAAAD","timestamp":"2025-11-17 03:19:45"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763338785]","timestamp":"2025-11-17 03:19:46"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763338785 by auditor_1763338757869","timestamp":"2025-11-17 03:19:50"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763338785: reg query HKLM\\SAM","timestamp":"2025-11-17 03:19:53"}
+{"level":"info","message":"Auditor auditor_1763338757869 started viewing session demo_DESKTOP-EEIBEII_1763338785","timestamp":"2025-11-17 03:19:53"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763338785: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 03:19:56"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763338785: net localgroup administrators hacker /add","timestamp":"2025-11-17 03:19:59"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763338785: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 03:20:02"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763338785: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 03:20:05"}
+{"level":"info","message":"Auditor auditor_1763338757869 started viewing session demo_DESKTOP-EEIBEII_1763338785","timestamp":"2025-11-17 03:20:24"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763338785 by auditor_1763338757869","timestamp":"2025-11-17 03:20:25"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763338785 by auditor_1763338757869","timestamp":"2025-11-17 03:20:27"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763338785","timestamp":"2025-11-17 03:21:14"}
+{"level":"info","message":"Client disconnected: EIOnCWU3qJ6fjKXhAAAD","timestamp":"2025-11-17 03:21:14"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:25:05"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:25:05"}
+{"level":"info","message":"Client connected: aiybWZRzEPzheIIPAAAB","timestamp":"2025-11-17 03:25:06"}
+{"level":"info","message":"Client connected: nI7PydG7Ogw8IjyyAAAD","timestamp":"2025-11-17 03:25:14"}
+{"level":"info","message":"Dashboard connected: nI7PydG7Ogw8IjyyAAAD","timestamp":"2025-11-17 03:25:14"}
+{"level":"info","message":"Client connected: k5r0FMQuOkQeG_qHAAAF","timestamp":"2025-11-17 03:25:21"}
+{"level":"info","message":"Dashboard connected: k5r0FMQuOkQeG_qHAAAF","timestamp":"2025-11-17 03:25:22"}
+{"level":"info","message":"Dashboard connected: k5r0FMQuOkQeG_qHAAAF","timestamp":"2025-11-17 03:25:22"}
+{"level":"info","message":"Client connected: jwpC0xH0kLw4005_AAAH","timestamp":"2025-11-17 03:25:33"}
+{"level":"info","message":"Dashboard connected: jwpC0xH0kLw4005_AAAH","timestamp":"2025-11-17 03:25:34"}
+{"level":"info","message":"Dashboard connected: jwpC0xH0kLw4005_AAAH","timestamp":"2025-11-17 03:25:34"}
+{"level":"info","message":"Client connected: bLvlimQdwhGQa71eAAAJ","timestamp":"2025-11-17 03:25:40"}
+{"level":"info","message":"Dashboard connected: bLvlimQdwhGQa71eAAAJ","timestamp":"2025-11-17 03:25:41"}
+{"level":"info","message":"Client connected: uqGtG5vhVD1tplcMAAAL","timestamp":"2025-11-17 03:25:48"}
+{"level":"info","message":"Dashboard connected: uqGtG5vhVD1tplcMAAAL","timestamp":"2025-11-17 03:25:49"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:29:05"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:29:05"}
+{"level":"info","message":"Client connected: pqWwdpn6ev18OMWGAAAB","timestamp":"2025-11-17 03:29:06"}
+{"level":"info","message":"Client connected: tCc12OBzIJWaLeUKAAAD","timestamp":"2025-11-17 03:29:07"}
+{"level":"info","message":"Client connected: 8D-6VvDtolaANtQ2AAAF","timestamp":"2025-11-17 03:29:07"}
+{"level":"info","message":"Client connected: wHcFYdqoqONG5xrAAAAH","timestamp":"2025-11-17 03:29:07"}
+{"level":"info","message":"Client connected: zm9f3bo0PI5WXZB_AAAJ","timestamp":"2025-11-17 03:29:07"}
+{"level":"info","message":"Client connected: elNKQ-xJTzswa3qIAAAL","timestamp":"2025-11-17 03:29:07"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:29:30"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:29:30"}
+{"level":"info","message":"Client connected: 0O4v1yEtDr7Tb4ZWAAAB","timestamp":"2025-11-17 03:29:30"}
+{"level":"info","message":"Client connected: -9UGD_NxUbDWFW_cAAAD","timestamp":"2025-11-17 03:29:30"}
+{"level":"info","message":"Client connected: Qplsji6y__aE3uVxAAAF","timestamp":"2025-11-17 03:29:30"}
+{"level":"info","message":"Client connected: 46fLcUD6a4Cmw3gqAAAH","timestamp":"2025-11-17 03:29:30"}
+{"level":"info","message":"Client connected: VZtb0l81DA3m5NeCAAAJ","timestamp":"2025-11-17 03:29:32"}
+{"level":"info","message":"Client connected: W0XncvsGi2f3_PHWAAAL","timestamp":"2025-11-17 03:29:32"}
+{"level":"info","message":"Client connected: QdqzRPF5yRx2NpQUAAAN","timestamp":"2025-11-17 03:29:40"}
+{"level":"info","message":"Dashboard connected: QdqzRPF5yRx2NpQUAAAN","timestamp":"2025-11-17 03:29:40"}
+{"level":"info","message":"Dashboard connected: QdqzRPF5yRx2NpQUAAAN","timestamp":"2025-11-17 03:29:40"}
+{"level":"info","message":"Client disconnected: Qplsji6y__aE3uVxAAAF","timestamp":"2025-11-17 03:29:42"}
+{"level":"info","message":"Client disconnected: W0XncvsGi2f3_PHWAAAL","timestamp":"2025-11-17 03:29:42"}
+{"level":"info","message":"Client disconnected: 0O4v1yEtDr7Tb4ZWAAAB","timestamp":"2025-11-17 03:29:42"}
+{"level":"info","message":"Client disconnected: -9UGD_NxUbDWFW_cAAAD","timestamp":"2025-11-17 03:29:42"}
+{"level":"info","message":"Client disconnected: VZtb0l81DA3m5NeCAAAJ","timestamp":"2025-11-17 03:29:42"}
+{"level":"info","message":"Client disconnected: 46fLcUD6a4Cmw3gqAAAH","timestamp":"2025-11-17 03:29:42"}
+{"level":"info","message":"Client connected: RQHhm2ofwe5dR28JAAAP","timestamp":"2025-11-17 03:30:26"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763339426]","timestamp":"2025-11-17 03:30:26"}
+{"level":"info","message":"Auditor auditor_1763339380741 started viewing session demo_DESKTOP-EEIBEII_1763339426","timestamp":"2025-11-17 03:30:30"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763339426: reg query HKLM\\SAM","timestamp":"2025-11-17 03:30:33"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763339426: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 03:30:36"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763339426 by auditor_1763339380741","timestamp":"2025-11-17 03:30:37"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763339426: net localgroup administrators hacker /add","timestamp":"2025-11-17 03:30:39"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763339426: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 03:30:42"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763339426: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 03:30:45"}
+{"level":"info","message":"Recording stopped for session demo_DESKTOP-EEIBEII_1763339426","timestamp":"2025-11-17 03:30:57"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:30:58"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:30:58"}
+{"level":"info","message":"Client connected: qDfoy1jmVIz1mAqbAAAB","timestamp":"2025-11-17 03:30:58"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:34:28"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:34:28"}
+{"level":"info","message":"Client connected: hGQeGKoFb6xWF-1RAAAB","timestamp":"2025-11-17 03:34:32"}
+{"level":"info","message":"Auditor auditor_1763339380741 started viewing session demo_DESKTOP-EEIBEII_1763339426","timestamp":"2025-11-17 03:34:32"}
+{"level":"info","message":"Client disconnected: hGQeGKoFb6xWF-1RAAAB","timestamp":"2025-11-17 03:35:28"}
+{"level":"info","message":"Client connected: Cdc1tMe60GQdEK7MAAAD","timestamp":"2025-11-17 03:35:28"}
+{"level":"info","message":"Dashboard connected: Cdc1tMe60GQdEK7MAAAD","timestamp":"2025-11-17 03:35:28"}
+{"level":"info","message":"Dashboard connected: Cdc1tMe60GQdEK7MAAAD","timestamp":"2025-11-17 03:35:28"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:36:41"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:36:41"}
+{"level":"info","message":"Client connected: zHqLziTtQtNvwQgnAAAB","timestamp":"2025-11-17 03:36:42"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:37:37"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:37:37"}
+{"level":"info","message":"Client connected: Y-FF0pIi-Mb7jBAJAAAB","timestamp":"2025-11-17 03:37:37"}
+{"level":"info","message":"Client connected: BmlwBlbCU4xFSkmhAAAD","timestamp":"2025-11-17 03:38:14"}
+{"level":"info","message":"Dashboard connected: BmlwBlbCU4xFSkmhAAAD","timestamp":"2025-11-17 03:38:14"}
+{"level":"info","message":"Dashboard connected: BmlwBlbCU4xFSkmhAAAD","timestamp":"2025-11-17 03:38:14"}
+{"level":"info","message":"Client connected: -CTl6-COcol8XQkzAAAF","timestamp":"2025-11-17 03:38:52"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763339932]","timestamp":"2025-11-17 03:38:52"}
+{"level":"info","message":"Auditor auditor_1763339894113 started viewing session demo_DESKTOP-EEIBEII_1763339932","timestamp":"2025-11-17 03:38:56"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763339932: reg query HKLM\\SAM","timestamp":"2025-11-17 03:38:59"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763339932 by auditor_1763339894113, recording ID: 6db8eabf-a34f-4768-8935-9da19319ac18","timestamp":"2025-11-17 03:39:00"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763339932: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 03:39:02"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763339932: net localgroup administrators hacker /add","timestamp":"2025-11-17 03:39:05"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763339932: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 03:39:08"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763339932: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 03:39:11"}
+{"level":"info","message":"Recording stopped for session demo_DESKTOP-EEIBEII_1763339932, recording ID: 6db8eabf-a34f-4768-8935-9da19319ac18","timestamp":"2025-11-17 03:39:17"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:39:17"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:39:17"}
+{"level":"info","message":"Client connected: v0Qoh5xPo31w3teJAAAB","timestamp":"2025-11-17 03:39:18"}
+{"level":"info","message":"Client connected: 1kRxEUA2w03MUM1cAAAD","timestamp":"2025-11-17 03:39:18"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:46:22"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:46:22"}
+{"level":"info","message":"Client connected: dymb8co9SS-jmlOnAAAB","timestamp":"2025-11-17 03:46:23"}
+{"level":"info","message":"Dashboard connected: dymb8co9SS-jmlOnAAAB","timestamp":"2025-11-17 03:46:23"}
+{"level":"info","message":"Dashboard connected: dymb8co9SS-jmlOnAAAB","timestamp":"2025-11-17 03:46:23"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:46:36"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:46:36"}
+{"level":"info","message":"Client connected: oXnznC9Kvds1Y7UWAAAB","timestamp":"2025-11-17 03:46:37"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:46:54"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:46:54"}
+{"level":"info","message":"Client connected: a_sgXyqMlvgVai3YAAAB","timestamp":"2025-11-17 03:46:54"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:48:22"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:48:22"}
+{"level":"info","message":"Client connected: Hl1KZVRpKWx936fzAAAB","timestamp":"2025-11-17 03:48:22"}
+{"level":"info","message":"Client disconnected: Hl1KZVRpKWx936fzAAAB","timestamp":"2025-11-17 03:48:36"}
+{"level":"info","message":"Client connected: 0hAz0V2eYBenFm7iAAAD","timestamp":"2025-11-17 03:48:36"}
+{"level":"info","message":"Dashboard connected: 0hAz0V2eYBenFm7iAAAD","timestamp":"2025-11-17 03:48:36"}
+{"level":"info","message":"Dashboard connected: 0hAz0V2eYBenFm7iAAAD","timestamp":"2025-11-17 03:48:36"}
+{"level":"info","message":"Client connected: 2SnIGRexdEG32kohAAAF","timestamp":"2025-11-17 03:48:54"}
+{"level":"info","message":"Dashboard connected: 2SnIGRexdEG32kohAAAF","timestamp":"2025-11-17 03:48:54"}
+{"level":"info","message":"Dashboard connected: 2SnIGRexdEG32kohAAAF","timestamp":"2025-11-17 03:48:54"}
+{"level":"info","message":"Client connected: 3_zRblIsx9mRVnKXAAAH","timestamp":"2025-11-17 03:49:03"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763340543]","timestamp":"2025-11-17 03:49:03"}
+{"level":"info","message":"Auditor auditor_1763340534772 started viewing session demo_DESKTOP-EEIBEII_1763340543","timestamp":"2025-11-17 03:49:08"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763340543: reg query HKLM\\SAM","timestamp":"2025-11-17 03:49:10"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763340543: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 03:49:13"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763340543: net localgroup administrators hacker /add","timestamp":"2025-11-17 03:49:16"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763340543 by auditor_1763340534772, recording ID: 15bea70d-cf71-44bd-9e8b-99c42ce01e01","timestamp":"2025-11-17 03:49:16"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763340543: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 03:49:19"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763340543: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 03:49:22"}
+{"level":"info","message":"Recording stopped for session demo_DESKTOP-EEIBEII_1763340543, recording ID: 15bea70d-cf71-44bd-9e8b-99c42ce01e01","timestamp":"2025-11-17 03:49:33"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:49:34"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:49:34"}
+{"level":"info","message":"Client connected: 5AdtGeBc10tgUg_jAAAB","timestamp":"2025-11-17 03:49:34"}
+{"level":"info","message":"Client connected: U8nWSAeoxKB9Ytf8AAAD","timestamp":"2025-11-17 03:49:34"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763340543]","timestamp":"2025-11-17 03:49:34"}
+{"level":"info","message":"Client connected: G3PBNtKfM4U2OUoOAAAF","timestamp":"2025-11-17 03:49:35"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763340543 by auditor_1763340534772, recording ID: 705a1466-c0b3-49b2-807b-015ed6eb0053","timestamp":"2025-11-17 03:50:24"}
+{"level":"info","message":"Client disconnected: G3PBNtKfM4U2OUoOAAAF","timestamp":"2025-11-17 03:50:27"}
+{"level":"info","message":"Client connected: uckEHy3qKy4gyHmQAAAH","timestamp":"2025-11-17 03:50:27"}
+{"level":"info","message":"Dashboard connected: uckEHy3qKy4gyHmQAAAH","timestamp":"2025-11-17 03:50:27"}
+{"level":"info","message":"Dashboard connected: uckEHy3qKy4gyHmQAAAH","timestamp":"2025-11-17 03:50:27"}
+{"level":"info","message":"Auditor auditor_1763340627487 started viewing session demo_DESKTOP-EEIBEII_1763340543","timestamp":"2025-11-17 03:50:29"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763340543 by auditor_1763340627487, recording ID: a4ed2781-bfae-4ca9-9537-9c91e87ac6d7","timestamp":"2025-11-17 03:50:32"}
+{"level":"info","message":"Recording stopped for session demo_DESKTOP-EEIBEII_1763340543, recording ID: a4ed2781-bfae-4ca9-9537-9c91e87ac6d7","timestamp":"2025-11-17 03:50:59"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:50:59"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:50:59"}
+{"level":"info","message":"Client connected: BvUCCUCo7DGbHQCXAAAC","timestamp":"2025-11-17 03:51:00"}
+{"level":"info","message":"Client connected: _ydKR-brZvGNSPm9AAAD","timestamp":"2025-11-17 03:51:00"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763340543]","timestamp":"2025-11-17 03:51:00"}
+{"level":"info","message":"Client connected: kXyVBiXu1i00R9S0AAAF","timestamp":"2025-11-17 03:51:00"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763340543","timestamp":"2025-11-17 03:52:09"}
+{"level":"info","message":"Client disconnected: BvUCCUCo7DGbHQCXAAAC","timestamp":"2025-11-17 03:52:09"}
+{"level":"info","message":"Client disconnected: _ydKR-brZvGNSPm9AAAD","timestamp":"2025-11-17 03:52:13"}
+{"level":"info","message":"Client connected: C5o0xfnaSrodHastAAAH","timestamp":"2025-11-17 03:52:13"}
+{"level":"info","message":"Dashboard connected: C5o0xfnaSrodHastAAAH","timestamp":"2025-11-17 03:52:13"}
+{"level":"info","message":"Dashboard connected: C5o0xfnaSrodHastAAAH","timestamp":"2025-11-17 03:52:13"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 03:57:46"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 03:57:46"}
+{"level":"info","message":"Client connected: 3Bh4Qt3y6Ly1yYyFAAAB","timestamp":"2025-11-17 03:57:47"}
+{"level":"info","message":"Client connected: JuZDU2t20wtef6g-AAAD","timestamp":"2025-11-17 03:57:51"}
+{"level":"info","message":"Dashboard connected: JuZDU2t20wtef6g-AAAD","timestamp":"2025-11-17 03:57:51"}
+{"level":"info","message":"Dashboard connected: JuZDU2t20wtef6g-AAAD","timestamp":"2025-11-17 03:57:51"}
+{"level":"info","message":"Client connected: JeRDIuFInaLupQvYAAAF","timestamp":"2025-11-17 03:57:56"}
+{"level":"info","message":"Dashboard connected: JeRDIuFInaLupQvYAAAF","timestamp":"2025-11-17 03:57:56"}
+{"level":"info","message":"Dashboard connected: JeRDIuFInaLupQvYAAAF","timestamp":"2025-11-17 03:57:56"}
+{"level":"info","message":"Client connected: YHfcD5IPwSuRPueDAAAH","timestamp":"2025-11-17 03:58:26"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763341106]","timestamp":"2025-11-17 03:58:26"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763341106: reg query HKLM\\SAM","timestamp":"2025-11-17 03:58:33"}
+{"level":"info","message":"Client disconnected: JeRDIuFInaLupQvYAAAF","timestamp":"2025-11-17 03:58:34"}
+{"level":"info","message":"Client connected: WjiEyhWjI7jBPPpuAAAJ","timestamp":"2025-11-17 03:58:34"}
+{"level":"info","message":"Dashboard connected: WjiEyhWjI7jBPPpuAAAJ","timestamp":"2025-11-17 03:58:34"}
+{"level":"info","message":"Dashboard connected: WjiEyhWjI7jBPPpuAAAJ","timestamp":"2025-11-17 03:58:35"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763341106: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 03:58:36"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763341106: net localgroup administrators hacker /add","timestamp":"2025-11-17 03:58:39"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763341106: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 03:58:42"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763341106: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 03:58:45"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763341106","timestamp":"2025-11-17 03:59:00"}
+{"level":"info","message":"Client disconnected: YHfcD5IPwSuRPueDAAAH","timestamp":"2025-11-17 03:59:00"}
+{"level":"info","message":"Client disconnected: WjiEyhWjI7jBPPpuAAAJ","timestamp":"2025-11-17 03:59:02"}
+{"level":"info","message":"Client connected: 1FBFY65971DfDLglAAAL","timestamp":"2025-11-17 03:59:02"}
+{"level":"info","message":"Dashboard connected: 1FBFY65971DfDLglAAAL","timestamp":"2025-11-17 03:59:02"}
+{"level":"info","message":"Dashboard connected: 1FBFY65971DfDLglAAAL","timestamp":"2025-11-17 03:59:02"}
+{"level":"info","message":"Client connected: asaF4uN6sT9Fng-nAAAN","timestamp":"2025-11-17 03:59:10"}
+{"level":"info","message":"Agent registered: Kxrty@DESKTOP-EEIBEII [DESKTOP-EEIBEII_Kxrty_1763341150]","timestamp":"2025-11-17 03:59:10"}
+{"level":"info","message":"Client disconnected: 1FBFY65971DfDLglAAAL","timestamp":"2025-11-17 03:59:16"}
+{"level":"info","message":"Client connected: SZaj7iGdAhwVss4YAAAP","timestamp":"2025-11-17 03:59:16"}
+{"level":"info","message":"Dashboard connected: SZaj7iGdAhwVss4YAAAP","timestamp":"2025-11-17 03:59:16"}
+{"level":"info","message":"Dashboard connected: SZaj7iGdAhwVss4YAAAP","timestamp":"2025-11-17 03:59:16"}
+{"level":"info","message":"Auditor auditor_1763341156173 started viewing session DESKTOP-EEIBEII_Kxrty_1763341150","timestamp":"2025-11-17 03:59:18"}
+{"level":"info","message":"Client disconnected: 3Bh4Qt3y6Ly1yYyFAAAB","timestamp":"2025-11-17 03:59:52"}
+{"level":"info","message":"Client connected: ZzE6qG5pL-LoUYLCAAAR","timestamp":"2025-11-17 03:59:52"}
+{"level":"info","message":"Dashboard connected: ZzE6qG5pL-LoUYLCAAAR","timestamp":"2025-11-17 03:59:52"}
+{"level":"info","message":"Dashboard connected: ZzE6qG5pL-LoUYLCAAAR","timestamp":"2025-11-17 03:59:52"}
+{"level":"info","message":"Client disconnected: ZzE6qG5pL-LoUYLCAAAR","timestamp":"2025-11-17 03:59:54"}
+{"level":"info","message":"Agent disconnected: DESKTOP-EEIBEII_Kxrty_1763341150","timestamp":"2025-11-17 04:00:15"}
+{"level":"info","message":"Client disconnected: asaF4uN6sT9Fng-nAAAN","timestamp":"2025-11-17 04:00:15"}
+{"level":"info","message":"Client disconnected: SZaj7iGdAhwVss4YAAAP","timestamp":"2025-11-17 04:00:17"}
+{"level":"info","message":"Client connected: YrGCnuODUkvDTiWyAAAT","timestamp":"2025-11-17 04:00:17"}
+{"level":"info","message":"Dashboard connected: YrGCnuODUkvDTiWyAAAT","timestamp":"2025-11-17 04:00:17"}
+{"level":"info","message":"Dashboard connected: YrGCnuODUkvDTiWyAAAT","timestamp":"2025-11-17 04:00:17"}
+{"level":"info","message":"Client disconnected: YrGCnuODUkvDTiWyAAAT","timestamp":"2025-11-17 04:00:55"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 04:01:39"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 04:01:39"}
+{"level":"info","message":"Client connected: yTj0vqQ4jH4QRhGlAAAB","timestamp":"2025-11-17 04:01:40"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 04:14:57"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 04:14:57"}
+{"level":"info","message":"Client connected: qgbnUa3dWnPwSTUuAAAB","timestamp":"2025-11-17 04:15:07"}
+{"level":"info","message":"Dashboard connected: qgbnUa3dWnPwSTUuAAAB","timestamp":"2025-11-17 04:15:07"}
+{"level":"info","message":"Dashboard connected: qgbnUa3dWnPwSTUuAAAB","timestamp":"2025-11-17 04:15:07"}
+{"level":"info","message":"Client disconnected: qgbnUa3dWnPwSTUuAAAB","timestamp":"2025-11-17 04:15:16"}
+{"level":"info","message":"Client connected: 4pf94ednPQFCRoPLAAAD","timestamp":"2025-11-17 04:15:16"}
+{"level":"info","message":"Dashboard connected: 4pf94ednPQFCRoPLAAAD","timestamp":"2025-11-17 04:15:16"}
+{"level":"info","message":"Dashboard connected: 4pf94ednPQFCRoPLAAAD","timestamp":"2025-11-17 04:15:16"}
+{"level":"info","message":"Client connected: M5VV_-qzrPzQwSW_AAAF","timestamp":"2025-11-17 04:15:36"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763342136]","timestamp":"2025-11-17 04:15:36"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763342136: reg query HKLM\\SAM","timestamp":"2025-11-17 04:15:43"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763342136: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 04:15:46"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763342136: net localgroup administrators hacker /add","timestamp":"2025-11-17 04:15:49"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763342136: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 04:15:52"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763342136: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 04:15:55"}
+{"level":"info","message":"Auditor auditor_1763342116741 started viewing session demo_DESKTOP-EEIBEII_1763342136","timestamp":"2025-11-17 04:15:59"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763342136","timestamp":"2025-11-17 04:16:34"}
+{"level":"info","message":"Client disconnected: M5VV_-qzrPzQwSW_AAAF","timestamp":"2025-11-17 04:16:34"}
+{"level":"info","message":"Client disconnected: 4pf94ednPQFCRoPLAAAD","timestamp":"2025-11-17 04:17:43"}
+{"level":"info","message":"Client connected: ZxFwHCkmRBruaVgkAAAH","timestamp":"2025-11-17 04:17:44"}
+{"level":"info","message":"Dashboard connected: ZxFwHCkmRBruaVgkAAAH","timestamp":"2025-11-17 04:17:44"}
+{"level":"info","message":"Dashboard connected: ZxFwHCkmRBruaVgkAAAH","timestamp":"2025-11-17 04:17:44"}
+{"level":"info","message":"Client disconnected: ZxFwHCkmRBruaVgkAAAH","timestamp":"2025-11-17 04:17:46"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 05:11:59"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 05:11:59"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:13:11"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:13:11"}
+{"level":"info","message":"Client connected: SwQdjXuUY3Msn9XZAAAB","timestamp":"2025-11-17 07:13:22"}
+{"level":"info","message":"Dashboard connected: SwQdjXuUY3Msn9XZAAAB","timestamp":"2025-11-17 07:13:22"}
+{"level":"info","message":"Dashboard connected: SwQdjXuUY3Msn9XZAAAB","timestamp":"2025-11-17 07:13:22"}
+{"level":"info","message":"Client connected: T0WePJV9QngcMT_MAAAD","timestamp":"2025-11-17 07:14:50"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763352890]","timestamp":"2025-11-17 07:14:50"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763352890: reg query HKLM\\SAM","timestamp":"2025-11-17 07:14:57"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763352890: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 07:15:00"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763352890: net localgroup administrators hacker /add","timestamp":"2025-11-17 07:15:03"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763352890: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 07:15:06"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763352890: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 07:15:09"}
+{"level":"info","message":"Auditor auditor_1763352802532 started viewing session demo_DESKTOP-EEIBEII_1763352890","timestamp":"2025-11-17 07:15:26"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763352890 by auditor_1763352802532, recording ID: 9eb6802f-3bc0-47a3-bdac-6f9d2fb188cf","timestamp":"2025-11-17 07:15:47"}
+{"level":"info","message":"Recording stopped for session demo_DESKTOP-EEIBEII_1763352890, recording ID: 9eb6802f-3bc0-47a3-bdac-6f9d2fb188cf","timestamp":"2025-11-17 07:16:05"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:16:05"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:16:05"}
+{"level":"info","message":"Client connected: s_u67CDGR6J1_PSkAAAB","timestamp":"2025-11-17 07:16:06"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763352890]","timestamp":"2025-11-17 07:16:06"}
+{"level":"info","message":"Client connected: lRf0slodJ7-06bvLAAAD","timestamp":"2025-11-17 07:16:06"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763352890","timestamp":"2025-11-17 07:17:12"}
+{"level":"info","message":"Client disconnected: s_u67CDGR6J1_PSkAAAB","timestamp":"2025-11-17 07:17:12"}
+{"level":"info","message":"Client disconnected: lRf0slodJ7-06bvLAAAD","timestamp":"2025-11-17 07:17:14"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:17:25"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:17:25"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:23:39"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:23:39"}
+{"level":"info","message":"Client connected: xhiI3zheoCcVIhvDAAAB","timestamp":"2025-11-17 07:23:49"}
+{"level":"info","message":"Dashboard connected: xhiI3zheoCcVIhvDAAAB","timestamp":"2025-11-17 07:23:49"}
+{"level":"info","message":"Dashboard connected: xhiI3zheoCcVIhvDAAAB","timestamp":"2025-11-17 07:23:49"}
+{"level":"info","message":"Client connected: XvbgxZo3nA3qKKWqAAAD","timestamp":"2025-11-17 07:24:04"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763353444]","timestamp":"2025-11-17 07:24:04"}
+{"level":"info","message":"Auditor auditor_1763353429811 started viewing session demo_DESKTOP-EEIBEII_1763353444","timestamp":"2025-11-17 07:24:09"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763353444: reg query HKLM\\SAM","timestamp":"2025-11-17 07:24:11"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763353444 by auditor_1763353429811, recording ID: fbcc2627-60e7-4e36-9b00-acbfb83ebc48","timestamp":"2025-11-17 07:24:13"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763353444: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 07:24:14"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763353444: net localgroup administrators hacker /add","timestamp":"2025-11-17 07:24:17"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763353444: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 07:24:20"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763353444: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 07:24:23"}
+{"level":"info","message":"Recording stopped for session demo_DESKTOP-EEIBEII_1763353444, recording ID: fbcc2627-60e7-4e36-9b00-acbfb83ebc48","timestamp":"2025-11-17 07:24:24"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:24:25"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:24:25"}
+{"level":"info","message":"Client connected: EAObVgnxYOu4GnNVAAAB","timestamp":"2025-11-17 07:24:25"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763353444]","timestamp":"2025-11-17 07:24:25"}
+{"level":"info","message":"Client connected: 5tvtAwfl0UZVa6DxAAAD","timestamp":"2025-11-17 07:24:26"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763353444","timestamp":"2025-11-17 07:25:05"}
+{"level":"info","message":"Client disconnected: EAObVgnxYOu4GnNVAAAB","timestamp":"2025-11-17 07:25:05"}
+{"level":"info","message":"Client connected: TkrMeyMJAulRzpGyAAAF","timestamp":"2025-11-17 07:25:29"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763353529]","timestamp":"2025-11-17 07:25:29"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763353529","timestamp":"2025-11-17 07:25:32"}
+{"level":"info","message":"Client disconnected: TkrMeyMJAulRzpGyAAAF","timestamp":"2025-11-17 07:25:32"}
+{"level":"info","message":"Client disconnected: 5tvtAwfl0UZVa6DxAAAD","timestamp":"2025-11-17 07:25:38"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:29:32"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:29:32"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:29:50"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:29:50"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:29:57"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:29:57"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:29:59"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:29:59"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:33:49"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:33:49"}
+{"level":"info","message":"Client connected: LaEwWEZP6V9pvdXOAAAB","timestamp":"2025-11-17 07:33:59"}
+{"level":"info","message":"Dashboard connected: LaEwWEZP6V9pvdXOAAAB","timestamp":"2025-11-17 07:33:59"}
+{"level":"info","message":"Dashboard connected: LaEwWEZP6V9pvdXOAAAB","timestamp":"2025-11-17 07:33:59"}
+{"level":"info","message":"Client connected: Fy1lqWl8hZjNxF5hAAAD","timestamp":"2025-11-17 07:34:10"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763354050]","timestamp":"2025-11-17 07:34:10"}
+{"level":"info","message":"Auditor auditor_1763354039909 started viewing session demo_DESKTOP-EEIBEII_1763354050","timestamp":"2025-11-17 07:34:14"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763354050 by auditor_1763354039909, recording ID: e63ac3a8-d8f2-4fb4-b19b-fa640bb541cb","timestamp":"2025-11-17 07:34:16"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763354050: reg query HKLM\\SAM","timestamp":"2025-11-17 07:34:17"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763354050: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 07:34:20"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763354050: net localgroup administrators hacker /add","timestamp":"2025-11-17 07:34:23"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763354050: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 07:34:26"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763354050: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 07:34:29"}
+{"level":"info","message":"Recording stopped for session demo_DESKTOP-EEIBEII_1763354050, recording ID: e63ac3a8-d8f2-4fb4-b19b-fa640bb541cb","timestamp":"2025-11-17 07:34:35"}
+{"level":"info","message":"Client disconnected: LaEwWEZP6V9pvdXOAAAB","timestamp":"2025-11-17 07:34:49"}
+{"level":"info","message":"Client connected: HmgAAvunewH9sLUOAAAF","timestamp":"2025-11-17 07:34:49"}
+{"level":"info","message":"Dashboard connected: HmgAAvunewH9sLUOAAAF","timestamp":"2025-11-17 07:34:49"}
+{"level":"info","message":"Dashboard connected: HmgAAvunewH9sLUOAAAF","timestamp":"2025-11-17 07:34:49"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763354050","timestamp":"2025-11-17 07:35:02"}
+{"level":"info","message":"Client disconnected: Fy1lqWl8hZjNxF5hAAAD","timestamp":"2025-11-17 07:35:02"}
+{"level":"info","message":"Client disconnected: HmgAAvunewH9sLUOAAAF","timestamp":"2025-11-17 07:35:39"}
+{"level":"info","message":"Client connected: Skkw6VEk5wRC73ioAAAH","timestamp":"2025-11-17 07:35:39"}
+{"level":"info","message":"Dashboard connected: Skkw6VEk5wRC73ioAAAH","timestamp":"2025-11-17 07:35:39"}
+{"level":"info","message":"Dashboard connected: Skkw6VEk5wRC73ioAAAH","timestamp":"2025-11-17 07:35:39"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:37:20"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:37:20"}
+{"level":"info","message":"Client connected: dyIMDXc1ff6NNYEqAAAB","timestamp":"2025-11-17 07:37:22"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:39:19"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:39:19"}
+{"level":"info","message":"Client connected: rovJD0RIX-Zjbr4eAAAB","timestamp":"2025-11-17 07:39:20"}
+{"level":"info","message":"Database initialized","timestamp":"2025-11-17 07:39:49"}
+{"level":"info","message":"Server running on port 3001","timestamp":"2025-11-17 07:39:49"}
+{"level":"info","message":"Client connected: hiCnK2qYykuv0A0NAAAB","timestamp":"2025-11-17 07:39:53"}
+{"level":"info","message":"Client connected: 3wfE3doKVqJbH-siAAAD","timestamp":"2025-11-17 07:41:54"}
+{"level":"info","message":"Dashboard connected: 3wfE3doKVqJbH-siAAAD","timestamp":"2025-11-17 07:41:54"}
+{"level":"info","message":"Dashboard connected: 3wfE3doKVqJbH-siAAAD","timestamp":"2025-11-17 07:41:54"}
+{"level":"info","message":"Client disconnected: 3wfE3doKVqJbH-siAAAD","timestamp":"2025-11-17 07:42:00"}
+{"level":"info","message":"Client disconnected: hiCnK2qYykuv0A0NAAAB","timestamp":"2025-11-17 07:42:00"}
+{"level":"info","message":"Client connected: m0DBnM1YxyfiCJMOAAAF","timestamp":"2025-11-17 07:42:00"}
+{"level":"info","message":"Dashboard connected: m0DBnM1YxyfiCJMOAAAF","timestamp":"2025-11-17 07:42:00"}
+{"level":"info","message":"Dashboard connected: m0DBnM1YxyfiCJMOAAAF","timestamp":"2025-11-17 07:42:00"}
+{"level":"info","message":"Client disconnected: m0DBnM1YxyfiCJMOAAAF","timestamp":"2025-11-17 07:42:02"}
+{"level":"info","message":"Client connected: PnlLCwwdejH1f1SGAAAH","timestamp":"2025-11-17 07:42:11"}
+{"level":"info","message":"Dashboard connected: PnlLCwwdejH1f1SGAAAH","timestamp":"2025-11-17 07:42:11"}
+{"level":"info","message":"Dashboard connected: PnlLCwwdejH1f1SGAAAH","timestamp":"2025-11-17 07:42:11"}
+{"level":"info","message":"Client connected: JJx-rVruTkEB7KdBAAAJ","timestamp":"2025-11-17 07:47:44"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763354864]","timestamp":"2025-11-17 07:47:44"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763354864: reg query HKLM\\SAM","timestamp":"2025-11-17 07:47:51"}
+{"level":"info","message":"Auditor auditor_1763354531145 started viewing session demo_DESKTOP-EEIBEII_1763354864","timestamp":"2025-11-17 07:47:52"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763354864: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 07:47:54"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763354864 by auditor_1763354531145, recording ID: 8d7bca02-67c3-478d-9606-da88a6583b7d","timestamp":"2025-11-17 07:47:55"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763354864: net localgroup administrators hacker /add","timestamp":"2025-11-17 07:47:57"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763354864: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 07:48:00"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763354864: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 07:48:03"}
+{"level":"info","message":"Recording stopped for session demo_DESKTOP-EEIBEII_1763354864, recording ID: 8d7bca02-67c3-478d-9606-da88a6583b7d","timestamp":"2025-11-17 07:48:03"}
+{"level":"info","message":"Dashboard connected: PnlLCwwdejH1f1SGAAAH","timestamp":"2025-11-17 07:49:42"}
+{"level":"info","message":"Dashboard connected: PnlLCwwdejH1f1SGAAAH","timestamp":"2025-11-17 07:49:42"}
+{"level":"info","message":"Client disconnected: PnlLCwwdejH1f1SGAAAH","timestamp":"2025-11-17 07:50:43"}
+{"level":"info","message":"Client connected: 2HTJZZHlkuUxvTGzAAAL","timestamp":"2025-11-17 07:50:43"}
+{"level":"info","message":"Dashboard connected: 2HTJZZHlkuUxvTGzAAAL","timestamp":"2025-11-17 07:50:43"}
+{"level":"info","message":"Dashboard connected: 2HTJZZHlkuUxvTGzAAAL","timestamp":"2025-11-17 07:50:43"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763354864","timestamp":"2025-11-17 07:53:19"}
+{"level":"info","message":"Client disconnected: JJx-rVruTkEB7KdBAAAJ","timestamp":"2025-11-17 07:53:19"}
+{"level":"info","message":"Client connected: 6HS8WtS08ZvirCHgAAAN","timestamp":"2025-11-17 07:53:30"}
+{"level":"info","message":"Agent registered: admin@DESKTOP-EEIBEII [demo_DESKTOP-EEIBEII_1763355210]","timestamp":"2025-11-17 07:53:30"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763355210 by auditor_1763355043300, recording ID: e648d54b-331c-4089-9b1c-741a9b998728","timestamp":"2025-11-17 07:53:37"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763355210: reg query HKLM\\SAM","timestamp":"2025-11-17 07:53:37"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763355210: net user hacker P@ssw0rd /add","timestamp":"2025-11-17 07:53:40"}
+{"level":"info","message":"Auditor auditor_1763355043300 started viewing session demo_DESKTOP-EEIBEII_1763355210","timestamp":"2025-11-17 07:53:40"}
+{"level":"info","message":"Recording stopped for session demo_DESKTOP-EEIBEII_1763355210, recording ID: e648d54b-331c-4089-9b1c-741a9b998728","timestamp":"2025-11-17 07:53:42"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763355210: net localgroup administrators hacker /add","timestamp":"2025-11-17 07:53:43"}
+{"level":"info","message":"Recording started for session demo_DESKTOP-EEIBEII_1763355210 by auditor_1763355043300, recording ID: f9f5359f-03fc-4ffb-8cef-4df0bb7fd733","timestamp":"2025-11-17 07:53:43"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763355210: takeown /f C:\\Windows\\System32\\config\\SAM","timestamp":"2025-11-17 07:53:46"}
+{"level":"warn","message":"Threat detected in session demo_DESKTOP-EEIBEII_1763355210: reg delete HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa /f","timestamp":"2025-11-17 07:53:49"}
+{"level":"info","message":"Recording stopped for session demo_DESKTOP-EEIBEII_1763355210, recording ID: f9f5359f-03fc-4ffb-8cef-4df0bb7fd733","timestamp":"2025-11-17 07:54:00"}
+{"level":"info","message":"Auditor auditor_1763355043300 started viewing session demo_DESKTOP-EEIBEII_1763355210","timestamp":"2025-11-17 07:55:15"}
+{"level":"info","message":"Client disconnected: 2HTJZZHlkuUxvTGzAAAL","timestamp":"2025-11-17 07:56:03"}
+{"level":"info","message":"Agent disconnected: demo_DESKTOP-EEIBEII_1763355210","timestamp":"2025-11-17 07:56:27"}
+{"level":"info","message":"Client disconnected: 6HS8WtS08ZvirCHgAAAN","timestamp":"2025-11-17 07:56:27"}
+{"level":"info","message":"Client connected: 2nhgME-KMwFh473uAAAP","timestamp":"2025-11-17 07:56:29"}

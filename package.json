@@ -1,0 +1,24 @@
+{
+  "name": "vibeman-monitoring-system",
+  "version": "1.0.0",
+  "description": "User session monitoring system with screen sharing and audit capabilities",
+  "private": true,
+  "workspaces": [
+    "server",
+    "dashboard"
+  ],
+  "scripts": {
+    "install-all": "npm install && cd server && npm install && cd ../dashboard && npm install",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:dashboard\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:dashboard": "cd dashboard && npm run dev",
+    "build": "cd dashboard && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["monitoring", "audit", "security"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

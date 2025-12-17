@@ -1,0 +1,271 @@
+.session-list {
+  background: #121212;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid #2a2a2a;
+}
+
+.panel-header {
+  background: #1e1e1e;
+  padding: 16px 20px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.panel-header h2 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #e5e7eb;
+  letter-spacing: -0.01em;
+}
+
+.sessions-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+.no-sessions {
+  text-align: center;
+  padding: 40px 20px;
+  color: #6b7280;
+}
+
+.no-sessions p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.no-sessions small {
+  color: #4b5563;
+}
+
+.session-card {
+  background: #1e1e1e;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 8px;
+  border: 1px solid #2a2a2a;
+  transition: all 0.2s ease;
+}
+
+.session-card:hover {
+  background: #252525;
+  border-color: #3a3a3a;
+}
+
+.session-card.alert-critical {
+  border-color: #dc2626;
+  background: rgba(220, 38, 38, 0.05);
+  animation: blink 1s infinite;
+}
+
+.session-card.alert-high {
+  border-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.05);
+  animation: blink 2s infinite;
+}
+
+.session-card.alert-medium {
+  border-color: #fbbf24;
+  background: rgba(251, 191, 36, 0.05);
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.session-info h3 {
+  font-size: 15px;
+  color: #e5e7eb;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.badge-privileged {
+  background: #dc2626;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.session-time {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.alert-badge {
+  padding: 4px 10px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.alert-badge.alert-critical {
+  background: #dc2626;
+  color: white;
+}
+
+.alert-badge.alert-high {
+  background: #f59e0b;
+  color: white;
+}
+
+.alert-badge.alert-medium {
+  background: #fbbf24;
+  color: #0a0a0a;
+}
+
+.session-details {
+  margin: 10px 0;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 13px;
+}
+
+.detail-row .label {
+  color: #6b7280;
+}
+
+.detail-row .value {
+  color: #e5e7eb;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  font-size: 12px;
+}
+
+.status-badge {
+  background: #6b7280;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.session-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #2a2a2a;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.15s ease;
+  background: #1e1e1e;
+  color: #e5e7eb;
+}
+
+.btn:hover {
+  background: #252525;
+  border-color: #3a3a3a;
+}
+
+.btn-primary {
+  background: #3b82f6;
+  color: white;
+  border-color: #3b82f6;
+}
+
+.btn-primary:hover {
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+.btn-success {
+  background: #6b7280;
+  color: white;
+  border-color: #6b7280;
+}
+
+.btn-success:hover {
+  background: #8b92a0;
+  border-color: #8b92a0;
+}
+
+.btn-warning {
+  background: #f59e0b;
+  color: white;
+  border-color: #f59e0b;
+}
+
+.btn-warning:hover {
+  background: #d97706;
+  border-color: #d97706;
+}
+
+.btn-info {
+  background: #3b82f6;
+  color: white;
+  border-color: #3b82f6;
+}
+
+.btn-info:hover {
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+.btn-danger {
+  background: #dc2626;
+  color: white;
+  border-color: #dc2626;
+}
+
+.btn-danger:hover {
+  background: #b91c1c;
+  border-color: #b91c1c;
+}
+
+.alerts-summary {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #2a2a2a;
+  font-size: 12px;
+}
+
+.alerts-summary strong {
+  color: #f59e0b;
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.alerts-summary ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.alerts-summary li {
+  padding: 4px 0;
+  color: #9ca3af;
+}
+
+.alert-time {
+  color: #6b7280;
+  margin-right: 8px;
+}
